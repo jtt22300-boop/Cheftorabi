@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -19,7 +18,7 @@
         header {
             background-color: #1a1a2e;
             color: #ffffff;
-            padding: 50px 20px;
+            padding: 60px 20px 50px; /* کمی فاصله بالا را بیشتر کردم */
             border-bottom: 5px solid #e94560;
         }
         h1 {
@@ -40,15 +39,21 @@
             box-shadow: 0 10px 20px rgba(0,0,0,0.1);
             position: relative;
         }
-        .chef-icon {
-            font-size: 60px;
-            margin-bottom: 20px;
-            display: inline-block;
-            background: #f4f4f9;
-            padding: 20px;
+        
+        /* استایل عکس شما */
+        .chef-photo {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
             border-radius: 50%;
-            box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+            border: 5px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin: -120px auto 20px; /* عکس را روی هدر می‌آورد */
+            display: block;
+            position: relative;
+            z-index: 10;
         }
+
         p {
             line-height: 1.8;
             font-size: 16px;
@@ -70,17 +75,22 @@
             color: #e94560;
             text-decoration: none;
             margin: 10px 0;
-            direction: ltr; /* برای اینکه شماره‌ها درست نمایش داده بشن */
+            direction: ltr; 
             font-weight: bold;
             background: #f9f9f9;
             padding: 10px;
             border-radius: 8px;
             border: 1px solid #eee;
+            transition: background 0.3s;
+        }
+        .phone-link:hover {
+            background: #e0e0e0;
         }
         .footer {
             margin-top: 40px;
             font-size: 14px;
             color: #888;
+            padding-bottom: 20px;
         }
     </style>
 </head>
@@ -92,7 +102,10 @@
     </header>
 
     <div class="container">
-        <div class="chef-icon">👨‍🍳</div>
+        
+        <!-- تصویر شما با لینک مستقیم -->
+        <img src="https://i.ibb.co/23qwfkqT/IMG-20261204-WA0063.jpg" alt="سرآشپز محمدجواد ترابی" class="chef-photo">
+        
         <h2>به وب‌سایت من خوش آمدید</h2>
         <p>
             سلام! من محمدجواد ترابی هستم. در این وب‌سایت قصد دارم تجربه‌های خودم در دنیای آشپزی، دستورهای غذایی خاص و خدمات خودم را با شما به اشتراک بگذارم.
@@ -100,7 +113,7 @@
         <p>
             این سایت به زودی کامل‌تر می‌شود و می‌توانید منوهای غذایی و گالری تصاویر را در اینجا مشاهده کنید.
         </p>
-        
+
         <div class="contact-section">
             <h3 class="contact-title">راه‌های ارتباطی</h3>
             <a href="tel:09128052652" class="phone-link">۰۹۱۲۸۰۵۲۶۵۲</a>
