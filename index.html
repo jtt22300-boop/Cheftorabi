@@ -18,7 +18,7 @@
         header {
             background-color: #1a1a2e;
             color: #ffffff;
-            padding: 60px 20px 50px; /* کمی فاصله بالا را بیشتر کردم */
+            padding: 60px 20px 70px; /* فاصله بیشتر برای قرارگیری عکس */
             border-bottom: 5px solid #e94560;
         }
         h1 {
@@ -32,7 +32,7 @@
         }
         .container {
             max-width: 600px;
-            margin: -30px auto 30px;
+            margin: -40px auto 30px;
             background: white;
             padding: 30px;
             border-radius: 15px;
@@ -40,15 +40,15 @@
             position: relative;
         }
         
-        /* استایل عکس شما */
+        /* استایل جدید برای عکس (مستطیلی و کامل) */
         .chef-photo {
-            width: 220px;
-            height: 220px;
-            object-fit: cover;
-            border-radius: 50%;
+            width: 100%;
+            max-width: 450px; /* حداکثر عرض عکس */
+            height: auto; /* ارتفاع به صورت خودکار تنظیم می‌شود تا عکس کشیده نشود */
+            border-radius: 15px; /* گوشه‌های گرد */
             border: 5px solid #fff;
-            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
-            margin: -120px auto 20px; /* عکس را روی هدر می‌آورد */
+            box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+            margin: -100px auto 25px; /* عکس را روی هدر می‌آورد */
             display: block;
             position: relative;
             z-index: 10;
@@ -58,6 +58,7 @@
             line-height: 1.8;
             font-size: 16px;
             color: #555;
+            margin-top: 20px;
         }
         .contact-section {
             margin-top: 30px;
