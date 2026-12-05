@@ -24,15 +24,20 @@ h1 { margin: 0; font-size: 32px; }
     font-size: 16px;
 }
 
-..main-nav {
+.main-nav {
     margin-top: 25px;
     display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+    justify-content: flex-start; /* برای اسکرول در موبایل */
+    flex-wrap: nowrap; /* جلوگیری از شکستن خط */
+    overflow-x: auto; /* اسکرول افقی */
     gap: 8px;
-    position: relative; /* این خط اضافه شد */
-    z-index: 20; /* این خط اضافه شد تا منو همیشه روی عکس باشه */
+    padding-bottom: 10px; /* یه کم فضا برای اسکرول */
+    position: relative;
+    z-index: 20;
+    -webkit-overflow-scrolling: touch;
 }
+/* مخفی کردن نوار اسکرول برای زیبایی */
+.main-nav::-webkit-scrollbar { display: none; } 
 .main-nav a {
     color: #fff;
     text-decoration: none;
