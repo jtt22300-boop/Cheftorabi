@@ -24,28 +24,29 @@ h1 { margin: 0; font-size: 32px; }
     font-size: 16px;
 }
 
-.main-nav {
+..main-nav {
     margin-top: 25px;
     display: flex;
-    justify-content: flex-start; /* برای اسکرول در موبایل */
-    flex-wrap: nowrap; /* جلوگیری از شکستن خط */
-    overflow-x: auto; /* اسکرول افقی */
+    justify-content: flex-start; /* از سمت راست شروع میشه */
+    flex-wrap: nowrap; /* اجازه نمیده دکمه‌ها به خط بعد برن */
+    overflow-x: auto; /* کاربر میتونه با انگشتش دکمه‌ها رو بکشه */
     gap: 8px;
-    padding-bottom: 10px; /* یه کم فضا برای اسکرول */
+    padding-bottom: 10px;
     position: relative;
     z-index: 20;
     -webkit-overflow-scrolling: touch;
 }
 /* مخفی کردن نوار اسکرول برای زیبایی */
-.main-nav::-webkit-scrollbar { display: none; } 
-.main-nav a {
+.main-nav::-webkit-scrollbar { display: none; }  
+..main-nav a {
     color: #fff;
     text-decoration: none;
-    padding: 8px 16px;
+    padding: 10px 16px;
     border-radius: 8px;
     background: rgba(255,255,255,0.1);
     transition: background 0.3s;
     font-size: 15px;
+    white-space: nowrap; /* متن دکمه رو یک‌خطی نگه میداره */
 }
 .main-nav a:hover,
 .main-nav a.active { background: #e94560; }
@@ -67,7 +68,7 @@ h1 { margin: 0; font-size: 32px; }
     border-radius: 15px;
     border: 5px solid #fff;
     box-shadow: 0 8px 25px rgba(0,0,0,0.2);
-    margin: -30px auto 25px;
+    margin: -50px auto 25px; /* عکس رو با فاصله مناسب میاره بالا */
     display: block;
     position: relative;
     z-index: 10;
